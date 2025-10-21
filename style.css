@@ -1,0 +1,60 @@
+
+body {
+  background: #0f2540;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.site-header {
+  position: fixed;
+  width: 100%;
+  background: rgba(15, 37, 64, 0.9);
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 15px 0;
+}
+.site-header .logo {
+  color: #e6b800;
+  font-weight: bold;
+  font-size: 20px;
+}
+.site-nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn-gold {
+  background: #e6b800;
+  color: #0f2540;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin: 10px;
+}
+img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+.gallery-grid img {
+  width: 300px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+.section {
+  padding: 100px 20px;
+}
